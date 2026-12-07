@@ -1,0 +1,8 @@
+[
+  {"match": "twelve", "occurrence": 1, "text": "12 KM", "color": "yellow"},
+  {"match": "seventy", "text": "1970", "color": "yellow"},
+  {"match": "twenty-three", "text": "23 CM", "color": "white"},
+  {"match": "eighty", "text": "180°C", "color": "orange"},
+  {"match": "ninety-two", "text": "1992", "color": "yellow"},
+  {"match": "deepest", "occurrence": 2, "text": "12,262 M", "color": "yellow"}
+]
